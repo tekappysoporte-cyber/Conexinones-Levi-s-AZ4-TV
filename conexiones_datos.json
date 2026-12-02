@@ -1216,6 +1216,70 @@
         "Tienda": "Outlet Espacio Urbano Antofagasta",
         "Conexion": "PCLO4000015404O",
         "Caja": "C3"
+    },
+    {
+        "Controlador": "",
+        "StoreNo": 42,
+        "Tienda": "Outlet Levis Jockey Premium",
+        "Conexion": "PPEO6000008801O",
+        "Caja": "MAIN"
+    },
+    {
+        "Controlador": "",
+        "StoreNo": 42,
+        "Tienda": "Outlet Levis Jockey Premium",
+        "Conexion": "PPEO6000008802O",
+        "Caja": "02"
+    },
+    {
+        "Controlador": "",
+        "StoreNo": 42,
+        "Tienda": "Outlet Levis Jockey Premium",
+        "Conexion": "PPEO6000008803O",
+        "Caja": "03"
+    },
+    {
+        "Controlador": "",
+        "StoreNo": 42,
+        "Tienda": "Outlet Levis Jockey Premium",
+        "Conexion": "PPEO6000008804O",
+        "Caja": "04"
+    },
+    {
+        "Controlador": "",
+        "StoreNo": 42,
+        "Tienda": "Outlet Levis Jockey Premium",
+        "Conexion": "PPEO6000008805O",
+        "Caja": "05"
+    },
+    {
+        "Controlador": "",
+        "StoreNo": 43,
+        "Tienda": "Levis Mall Aventura Arequipa",
+        "Conexion": "PPEO6000008701O",
+        "Caja": "C1"
+    },
+    {
+        "Controlador": "",
+        "StoreNo": 43,
+        "Tienda": "Levis Mall Aventura Arequipa",
+        "Conexion": "PPEO6000008702O",
+        "Caja": "C2"
+    },
+    {
+        "Controlador": "",
+        "StoreNo": 43,
+        "Tienda": "Levis Mall Aventura Arequipa",
+        "Conexion": "PPEO6000008703O",
+        "Caja": "C3"
+    },
+    {
+        "Controlador": "",
+        "StoreNo": 43,
+        "Tienda": "Levis Mall Aventura Arequipa",
+        "Conexion": "PPEO6000008704O",
+        "Caja": "C4"
     }
+
    
 ]
