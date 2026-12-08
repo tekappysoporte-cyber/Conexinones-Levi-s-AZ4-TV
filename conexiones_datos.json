@@ -1257,28 +1257,28 @@
         "StoreNo": 43,
         "Tienda": "Levis Mall Aventura Arequipa",
         "Conexion": "PPEO6000008701O",
-        "Caja": "C1"
+        "Caja": "MAIN"
     },
     {
         "Controlador": "",
         "StoreNo": 43,
         "Tienda": "Levis Mall Aventura Arequipa",
         "Conexion": "PPEO6000008702O",
-        "Caja": "C2"
+        "Caja": "C1"
     },
     {
         "Controlador": "",
         "StoreNo": 43,
         "Tienda": "Levis Mall Aventura Arequipa",
         "Conexion": "PPEO6000008703O",
-        "Caja": "C3"
+        "Caja": "C2"
     },
     {
         "Controlador": "",
         "StoreNo": 43,
         "Tienda": "Levis Mall Aventura Arequipa",
         "Conexion": "PPEO6000008704O",
-        "Caja": "C4"
+        "Caja": "C3"
     }
 
    
